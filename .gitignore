@@ -218,4 +218,6 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+token.json
+
 # End of https://www.toptal.com/developers/gitignore/api/windows,python,visualstudiocode
